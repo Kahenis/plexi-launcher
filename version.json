@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://raw.githubusercontent.com/Kahenis/plexi-launcher/main/Plexilauncher.apk",
   "test": false,
-  "notes": "Première version stable de Plexilauncher."
+  "notes": "Icônes météo et symboles dessinés par le launcher (plus de carrés blancs), dernières séries classées par vraie date d'ajout, possibilité de masquer une miniature de Continuer la lecture."
 }
