@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://raw.githubusercontent.com/Kahenis/plexi-launcher/main/Plexilauncher.apk",
   "test": false,
-  "notes": "Icônes météo et symboles dessinés par le launcher (plus de carrés blancs), dernières séries classées par vraie date d'ajout, possibilité de masquer une miniature de Continuer la lecture."
+  "notes": "Continuer la lecture : seulement les titres commencés et pas terminés ; épisodes suivants des séries en option."
 }
